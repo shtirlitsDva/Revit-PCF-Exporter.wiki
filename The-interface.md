@@ -13,7 +13,7 @@ The program window and it's tabs looks as follows:
 
 ##Setup tab
 ###PCF parameter MANAGEMENT
-**(2) Import PCF parameters** This button creates a number of shared parameters for piping systems, pipes, pipe fittings and accessories. Each parameter corresponds to a PCF field as specified in the format specification, see PCF COMPLIANCE for more information.
+**(2) Import PCF parameters** This button creates a number of shared parameters for piping systems, pipes, pipe fittings and accessories. Each parameter corresponds to a PCF field as specified in the format specification, see [PCF Compliance] (https://github.com/shtirlitsDva/pcf-exporter/wiki/PCF-compliance) for more information.
 
 **(3) Delete PCF parameters** If you no longer wish to have these parameters in the model you can use this button to completely delete them. Beware, any data associated with the parameters will be lost.
 
