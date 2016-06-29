@@ -38,7 +38,7 @@ Connectors on the main line must be linked, the connector of the branch is left 
 ###Elements with four or more connectors
 Scope: Two main connectors and extra (usually small bore) connectors for pressure measurement and such.
 
-The two connectors at the ends of the element must be linked. The extra connectors are left as is. They can be connected to piping by using the "tap" feature of the PCF format. Se TAPPING CONNECTIONS.
+The two connectors at the ends of the element must be linked. The extra connectors are left as is. They can be connected to piping by using the "tap" feature of the PCF format. Se [Tap Connections] (https://github.com/shtirlitsDva/pcf-exporter/wiki/Tap-connections).
 
 Scope: Cross tee, any element with more main "legs" than 3.
 
