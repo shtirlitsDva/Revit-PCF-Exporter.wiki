@@ -10,4 +10,5 @@ To get the most out of the program (in truth it is useless without knowledge of 
 1. [Excel Integration] (https://github.com/shtirlitsDva/pcf-exporter/wiki/Excel-integration)
 1. [PCF Compliance] (https://github.com/shtirlitsDva/pcf-exporter/wiki/PCF-compliance)
 1. [Tap Connections] (https://github.com/shtirlitsDva/pcf-exporter/wiki/Tap-connections)
+1. [Sample] (https://github.com/shtirlitsDva/pcf-exporter/wiki/Sample)
 
