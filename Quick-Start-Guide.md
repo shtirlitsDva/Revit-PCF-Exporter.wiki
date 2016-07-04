@@ -4,7 +4,7 @@
 1. Start Revit and open a process piping project. PCF Export works on pipes, pipe fittings (elbows, tees etc.) and pipe accessories (valves, instruments etc.) in the following referred to as "elements". Elements are grouped in pipelines based on the "Abbreviation" parameter of Piping System types. In the following the term "pipeline" refers to Piping System to which the elements are assigned.
 
 1. **(1)** Select "Add-Ins" tab. **(2)** Click "PCF Exporter" button in PCF Tools panel.
-    ![](https://github.com/shtirlitsDva/pcf-tools-public/blob/master/docs/qsg/QS01.png)
+    ![](https://github.com/shtirlitsDva/Revit-PCF-Exporter/wiki/pics/QS01.png)
 
 1. PCF Exporter window with Setup tab should become visible. **(1)** Click "Import PCF parameters" button. Add-in populates elements with the specific PCF shared parameters. **(2)** If running for the first time, click "Export schedule to EXCEL" button, if not and your EXCEL configuration file is ready then skip this step. _Note: this step requires MS Excel installed._
     ![](https://github.com/shtirlitsDva/pcf-tools-public/blob/master/docs/qsg/QS_02.png)
