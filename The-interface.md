@@ -1,11 +1,11 @@
 The interface is comprised of a Revit ribbon panel which is used to open a windows form with main program control elements.
 #The ribbon panel
 The ribbon panel is found under the "Add-Ins" tab of the Revit interface.
-    ![](https://github.com/shtirlitsDva/pcf-tools-public/blob/master/docs/qsg/QS01.png)
+    ![](https://github.com/shtirlitsDva/Revit-PCF-Exporter/wiki/pics/QS01.png)
 
 #The program window
 The program window and it's tabs looks as follows:
-    ![](https://github.com/shtirlitsDva/pcf-tools-public/blob/master/docs/qsg/QS_000007.png)
+    ![](https://github.com/shtirlitsDva/Revit-PCF-Exporter/wiki/pics/QS_000007.png)
 
 ##Tabs
 **(1) Tabs** The window contains 4 tabs: Setup, Config, Run and Help. "Setup" tab contains tools used to prepare parameters and corresponding data ready to export. "Config" tab configures the export process and sets PCF options. "Run" tab contains the "Go!" button which is used when everything is ready. Generally you'll want to start from the first tab and proceed top to bottom on each tab, moving to next tab when the previous step is complete.
