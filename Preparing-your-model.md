@@ -14,7 +14,7 @@ The add-in reads the location of connectors (system (pipes) and family (pipe fit
 In the following, connectors of the elements will be required to be made primary or secondary (also called linking of connectors). The first connector in a family is always a primary connector. You can assign any connector to be primary, but to define a secondary connector, the primary needs to be connected to another connector. This is achieved in the family editor by following this procedure:
 
 **(1)** Select the primary connector. The primary connector is marked by a cross. **(2)** Click the "Link Connectors" button. **(3)** Select the connector you want to become secondary. **(4)** Select one of those two connectors to verify that a line now connects them. This means that the two connectors now are linked and the second one has now become the secondary connector.
-    ![](https://github.com/shtirlitsDva/pcf-tools-public/blob/master/docs/qsg/QS_000005.png)
+    ![](https://github.com/shtirlitsDva/Revit-PCF-Exporter/wiki/pics/QS_000005.png)
 For many elements this will already be the case, because the link between connectors is used to facilitate transfer of flow between them.
 
 ###Elements with one connector
@@ -28,7 +28,7 @@ Scope: Any element with two connectors.
 The two connectors must be linked.
 
 1. Specific for flanges:
-    ![](https://github.com/shtirlitsDva/pcf-tools-public/blob/master/docs/qsg/QS_000006.png)
+    ![](https://github.com/shtirlitsDva/Revit-PCF-Exporter/wiki/pics/QS_000006.png)
 
 ###Elements with three connectors
 Scope: Tees, reducing tees
