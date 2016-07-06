@@ -15,6 +15,8 @@ Thus Piping Systems and elements have added 10 parameters used by CII when readi
 | PCF_PIPL_CII_FLUIDDST   | COMPONENT-ATTRIBUTE9  | Fluid density        | 999.56 kg./m^3 | Piping System Type |
 | PCF_PIPL_CII_HYDROPD    | COMPONENT-ATTRIBUTE10 | Hydro test pressure  | 35 barg        | Piping System Type |
 
+*Note*: You do not have to fill out the wall thickness parameter for each element in the model. This should be taken care of by the CII's PCF Interface's "Pipe Schedule" setting and this parameter be used only for exceptions.
+
 The parameters left empty are ignored when exporting, so leave all the CII parameters blank if you do not wish any of these to show up in your PCF file.
 
 The data entered in the parameters must contain unit designation where applicable. The units are parsed according to the "PCF_UNITS_MAP.TXT" found in the CII System folder (C:\ProgramData\Intergraph CAS\CAESAR II\\\<Version>\System). Make sure that you are using correct units when populating the parameters in Revit.
