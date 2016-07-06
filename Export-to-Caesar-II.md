@@ -20,3 +20,5 @@ The parameters left empty are ignored when exporting, so leave all the CII param
 The data entered in the parameters must contain unit designation where applicable. The units are parsed according to the "PCF_UNITS_MAP.TXT" found in the CII System folder (C:\ProgramData\Intergraph CAS\CAESAR II\\\<Version>\System). Make sure that you are using correct units when populating the parameters in Revit.
 
 Material names are likewise parsed according to PCF_MAT_MAP.txt. The parameter must contain the name of the material and the txt file must link that to a number. For example I had to add a line to this file like so: "406 1.0345S-16" to be able to use the EN13480 material 1.0345.
+
+The Revit PCF Exporter application features a Diameter Limit which can be used to filter out insignificant (small bore) piping from the exported PCF. This feature can be used instead of CII's Diameter Limit in the PCF Interface (this can be useful if CII crashes or fails to complete the import with its Diameter Limit turned on).
