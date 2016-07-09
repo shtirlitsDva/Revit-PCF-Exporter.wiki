@@ -136,7 +136,7 @@ Pipe supports implement following PCF keywords with corresponding Revit paramete
 | PCF_ELEM_SKEY         	| SKEY                        	| User input                            	|
 | PCF_ELEM_CATEGORY     	| CATEGORY                    	| User input                            	|
 | PCF_MAT_ID            	| MATERIAL-IDENTIFIER         	| Programatically determined            	|
-| PCF_ELEM_SUPPORT_NAME 	| NAME                        	|                                       	|
+| PCF_ELEM_SUPPORT_NAME 	| NAME                        	| Support specific keyword to facilitate export to Caesar II, must contain a valid name from PCF_RES_MAP.TXT. Must be empty for all other elements.                                      	|
 |                       	| UNIQUE-COMPONENT-IDENTIFIER 	| Programatically determined            	|
 | PCF_MAT_DESCR         	| DESCRIPTION                 	| Mandatory description of the support. 	|
 
