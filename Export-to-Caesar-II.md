@@ -1,5 +1,6 @@
 Exporting to Caesar II is made according to Caesar II User Guide chapter "Import PCF".
 
+##Piping elements
 Thus Piping Systems and elements have added 10 parameters used by CII when reading PCF files. These parameters are:
 
 | Parameter               | PCF Keyword           | CII data             | Example data   | Where              |
@@ -24,3 +25,6 @@ The data entered in the parameters must contain unit designation where applicabl
 Material names are likewise parsed according to PCF_MAT_MAP.txt. The parameter must contain the name of the material and the txt file must link that to a number. For example I had to add a line to this file like so: "406 1.0345S-16" to be able to use the EN13480 material 1.0345.
 
 The Revit PCF Exporter application features a Diameter Limit which can be used to filter out insignificant (small bore) piping from the exported PCF. This feature can be used instead of CII's Diameter Limit in the PCF Interface (this can be useful if CII crashes or fails to complete the import with its Diameter Limit turned on).
+
+##Supports
+To facilitate exporting of supports to CII, an element parameter is implemented: PCF_ELEM_SUPPORT_NAME. It must be blank for every other element than supports. For supports it must contain a name which must be defined in PCF_RES_MAP.TXT, again found in the CII system folder. See the CII User Guide chapter "Import PCF" for more information.
