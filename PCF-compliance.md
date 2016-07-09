@@ -119,9 +119,15 @@ According to recommendation in PCF Reference Guide, every component must have an
 Not implemented.
 
 #Extraction Techniques
-No parts implemented (most notably Supports) except:
+No parts implemented except:
 ##Tap Connections
 See TAP Connections.
+
+##Supports
+Only basic support for pipe supports implemented -- just enough to get Isogen based products (fx. Spoolgen) to accept those.
+
+Pipe supports implement following PCF keywords with corresponding Revit parameters:
+
 
 #System Isometrics
 Not implemented
