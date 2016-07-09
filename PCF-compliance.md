@@ -128,6 +128,17 @@ Only basic support for pipe supports implemented -- just enough to get Isogen ba
 
 Pipe supports implement following PCF keywords with corresponding Revit parameters:
 
+| Revit parameter       	| PCF keyword                 	| Note                                  	|
+|-----------------------	|-----------------------------	|---------------------------------------	|
+| PCF_ELEM_TYPE         	| Element declaration         	| Must contain "SUPPORT"                	|
+| PCF_ELEM_COMPID       	| COMPONENT-IDENTIFIER        	| Programatically determined            	|
+|                       	| CO-ORDS                     	| Read from Revit geometry              	|
+| PCF_ELEM_SKEY         	| SKEY                        	| User input                            	|
+| PCF_ELEM_CATEGORY     	| CATEGORY                    	| User input                            	|
+| PCF_MAT_ID            	| MATERIAL-IDENTIFIER         	| Programatically determined            	|
+| PCF_ELEM_SUPPORT_NAME 	| NAME                        	|                                       	|
+|                       	| UNIQUE-COMPONENT-IDENTIFIER 	| Programatically determined            	|
+| PCF_MAT_DESCR         	| DESCRIPTION                 	| Mandatory description of the support. 	|
 
 #System Isometrics
 Not implemented
