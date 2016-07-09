@@ -140,6 +140,8 @@ Pipe supports implement following PCF keywords with corresponding Revit paramete
 |                       	| UNIQUE-COMPONENT-IDENTIFIER 	| Programatically determined            	|
 | PCF_MAT_DESCR         	| DESCRIPTION                 	| Mandatory description of the support. 	|
 
+See [Pipe supports] (https://github.com/shtirlitsDva/Revit-PCF-Exporter/wiki/Pipe-supports) for how to implement supports in Revit so that application parses them correctly.
+
 #System Isometrics
 Not implemented
 
