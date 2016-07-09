@@ -8,3 +8,4 @@
 1. [Tap Connections] (https://github.com/shtirlitsDva/pcf-exporter/wiki/Tap-connections)
 1. [Sample] (https://github.com/shtirlitsDva/pcf-exporter/wiki/Sample)
 1. [Export to Caesar II] (https://github.com/shtirlitsDva/Revit-PCF-Exporter/wiki/Export-to-Caesar-II)
+1. [Pipe Supports] (https://github.com/shtirlitsDva/Revit-PCF-Exporter/wiki/Pipe-supports)
