@@ -34,7 +34,7 @@ The program window and it's tabs looks as follows:
 
 ##Config tab
 ###Scope
-**(10)** There are two options for scoping the export data: "All pipelines" and a single "Specific pipeline". Note, pipelines are defined as distinct Piping Systems. "All pipelines" option exports all elements divided in pipeline (Piping System) groups as defined by PCF syntax. "Specific pipeline" option activates an input box, where you must input the "Abbreviation" parameter of a specific Piping System and the system exports only elements that belong to said Piping System.
+**(10)** There are three options for scoping the export data: "All pipelines", single "Specific pipeline" and diameter limit filter. Note, pipelines are defined as distinct Piping Systems. "All pipelines" option exports all elements divided in pipeline (Piping System) groups as defined by PCF syntax. "Specific pipeline" option activates an input box, where you must input the "Abbreviation" parameter of a specific Piping System and the system exports only elements that belong to said Piping System. The diameter limit filter instructs the application to ignore all elements with diameter less or equal to the one input in the "Diameter limit" box.
 
 ###PCF File Header
 PCF has a number of general settings which have to be set when creating a valid PCF file.
