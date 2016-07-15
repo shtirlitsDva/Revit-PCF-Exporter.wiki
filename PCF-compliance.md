@@ -10,8 +10,8 @@ It is strongly recommended to acquaint yourself with the PCF file format specifi
 | UNITS-CO-ORDS       | INCH, MM    | User defined, interface  |
 | UNITS-BOLT-DIA      | MM          | Bolts not implemented    |
 | UNITS-BOLT-LENGTH   | MM          | Bolts not implemented    |
-| UNITS-ROTATION      | ---         | Supports not implemented |
-| UNITS-STIFFNESS     | ---         | Supports not implemented |
+| UNITS-ROTATION      | ---         | Not implemented |
+| UNITS-STIFFNESS     | ---         | Not implemented |
 | UNITS-WEIGHT        | KGS, LBS    | User defined, interface  |
 | UNITS-WEIGHT-LENGTH | METER, FEET | User defined, interface  |
 
