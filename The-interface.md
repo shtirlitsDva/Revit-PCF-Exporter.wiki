@@ -49,9 +49,9 @@ PCF has a number of general settings which have to be set when creating a valid 
 UNITS-WEIGHT LBS  
 UNITS-WEIGHT-LENGTH FEET
 
-##Run tab
-###Output directory
+## Run tab
+### Output directory
 **(15) Select output directory** Select a directory where the PCF file will be written.
 
-###Export PCF data
+### Export PCF data
 **(16) Export PCF** When everything is ready, push this button.
