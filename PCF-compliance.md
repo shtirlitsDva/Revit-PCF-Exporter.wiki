@@ -78,7 +78,7 @@ Currently, the types in the following table are implemented. Please do not hesit
 
 ## SKEY
 PCF_ELEM_SKEY contains the PCF component keyword SKEY. See PCF reference guide for information about valid SKEY values. This field is MANDATORY except for pipes for which it is blank. This field is second most important element attribute.
-##Coordinates
+## Coordinates
 Coordinates for such PCF keywords as END_POINT, BRANCH1_POINT, CENTRE_POINT etc. are obtained from Revit connector and element geometry. Nominal size of element ends is read from connector information. The coordinates and sizes are written in the units specified on the config tab of the interface. The keywords END_POINT will get appended (after the coordinates) anything stored in PCF_ELEM_END1 (primary connector) and PCF_ELEM_END2 (secondary connector). Keyword BRANCH1_POINT will get appended from PCF_ELEM_BP1. For more information see "External Keypoints" in PCF Reference Guide.  **NOTE**: Please be aware, that for pipe elements, the Revit API does not reliably return connectors in a certain order. Thus you may notice that pipe ends switch places when comparing two consecutive exported PCF files. This is true for any elements actually, that's why pipe accessories and fittings implement primary, secondary and tertiary classification of end points -- to be able to reliable discern between end points.
 ## Allowable Attributes
 Please note that there are a many more attributes that are listed in Component Information Sheets in PCF Reference Guide. If they do not appear in the following table it means that they are not implemented.
