@@ -2,7 +2,7 @@ The add-in implements parts of the PCF file specification to create a valid PCF 
 
 It is strongly recommended to acquaint yourself with the PCF file format specification. It can be found [here](http://www.intergraph.com/assets/pressreleases/2015/05-12-2015.aspx).
 
-#PCF Header
+# PCF Header
 | PCF keyword         | Value used  | Note                     |
 |---------------------|-------------|--------------------------|
 | ISOGEN-FILES        | ISOGEN.FLS  | Default spec             |
@@ -15,7 +15,7 @@ It is strongly recommended to acquaint yourself with the PCF file format specifi
 | UNITS-WEIGHT        | KGS, LBS    | User defined, interface  |
 | UNITS-WEIGHT-LENGTH | METER, FEET | User defined, interface  |
 
-#Pipeline Header Information
+# Pipeline Header Information
 | Parameter                   | PCF keyword                     |
 |-----------------------------|---------------------------------|
 | Piping System: Abbreviation | PIPELINE-REFERENCE              |
@@ -53,8 +53,8 @@ It is strongly recommended to acquaint yourself with the PCF file format specifi
 | Not implemented             | HIGHEST-ASSEMBLY-NUMBER         |
 | Not implemented             | OFFSET-IMPERIAL, OFFSET-METRIC  |
 
-#Component attributes
-##Component type
+# Component attributes
+## Component type
 PCF_ELEM_TYPE contains the component type specification such as ELBOW, VALVE, FLANGE, PIPE etc. This field is MANDATORY and in fact is the most important field for elements. **NOTE:** Elements with _empty_ PCF_ELEM_TYPE are ignored when exporting data to PCF file.
 
 Currently, the types in the following table are implemented. Please do not hesitate to request implementation of not yet implemented types.
@@ -76,11 +76,11 @@ Currently, the types in the following table are implemented. Please do not hesit
 | VALVE-ANGLE                       |
 | INSTRUMENT-DIAL                   |
 
-##SKEY
+## SKEY
 PCF_ELEM_SKEY contains the PCF component keyword SKEY. See PCF reference guide for information about valid SKEY values. This field is MANDATORY except for pipes for which it is blank. This field is second most important element attribute.
 ##Coordinates
 Coordinates for such PCF keywords as END_POINT, BRANCH1_POINT, CENTRE_POINT etc. are obtained from Revit connector and element geometry. Nominal size of element ends is read from connector information. The coordinates and sizes are written in the units specified on the config tab of the interface. The keywords END_POINT will get appended (after the coordinates) anything stored in PCF_ELEM_END1 (primary connector) and PCF_ELEM_END2 (secondary connector). Keyword BRANCH1_POINT will get appended from PCF_ELEM_BP1. For more information see "External Keypoints" in PCF Reference Guide.  **NOTE**: Please be aware, that for pipe elements, the Revit API does not reliably return connectors in a certain order. Thus you may notice that pipe ends switch places when comparing two consecutive exported PCF files. This is true for any elements actually, that's why pipe accessories and fittings implement primary, secondary and tertiary classification of end points -- to be able to reliable discern between end points.
-##Allowable Attributes
+## Allowable Attributes
 Please note that there are a many more attributes that are listed in Component Information Sheets in PCF Reference Guide. If they do not appear in the following table it means that they are not implemented.
 
 | Parameter               | PCF keyword                 |
@@ -98,32 +98,32 @@ Please note that there are a many more attributes that are listed in Component I
 | Read from Revit         | UNIQUE-COMPONENT-IDENTIFIER |
 | Not implemented         | MATERIAL-LIST               |
 
-##COMPONENT-IDENTIFIER
+## COMPONENT-IDENTIFIER
 Every element is assigned a number by the program upon the exportation of PCF data. This number is stored in the PCF_ELEM_COMPID and is used in conjunction with PCF keyword COMPONENT-IDENTIFIER.
-##Associated Components
+## Associated Components
 Not implemented.
-#Information Items
-##Messages
+# Information Items
+## Messages
 Not implemented.
-##Reference Dimensions
+## Reference Dimensions
 Not implemented.
-##Thickness Measurement Location
+## Thickness Measurement Location
 Not implemented
-##Other Information Items
+## Other Information Items
 Not implemented
 
-#Material Attributes
-##Material data
+# Material Attributes
+## Material data
 According to recommendation in PCF Reference Guide, every component must have an informative description. This information is stored in PCF_MAT_DESCR. This field is MANDATORY and is used in conjunction with PCF keyword DESCRIPTION. This data is then used to create a material list. Values for PCF keyword MATERIAL-IDENTIFIER is determined by the program and is stored in the parameter PCF_MAT_ID. Keyword ITEM-CODE is not implemented.
-##Additional Material Attributes
+## Additional Material Attributes
 Not implemented.
 
-#Extraction Techniques
+# Extraction Techniques
 No parts implemented except:
-##Tap Connections
+## Tap Connections
 See TAP Connections.
 
-##Supports
+## Supports
 Only basic support for pipe supports implemented -- just enough to get Isogen based products (fx. Spoolgen) to accept those.
 
 Pipe supports implement following PCF keywords with corresponding Revit parameters:
@@ -136,22 +136,22 @@ Pipe supports implement following PCF keywords with corresponding Revit paramete
 | PCF_ELEM_SKEY         	| SKEY                        	| User input                            	|
 | PCF_ELEM_CATEGORY     	| CATEGORY                    	| User input                            	|
 | PCF_MAT_ID            	| MATERIAL-IDENTIFIER         	| Programatically determined            	|
-| PCF_ELEM_SUPPORT_NAME 	| NAME                        	| Support specific keyword to facilitate export to Caesar II, must contain a valid name from PCF_RES_MAP.TXT. Must be empty for all other elements.                                      	|
+| PCF_ELEM_SUPPORT_NAME 	| NAME                        	| Support specific keyword to facilitate export to Caesar II, must contain a valid name from PCF_RES_MAP.TXT. Must be empty for all other elements.                                	|
 |                       	| UNIQUE-COMPONENT-IDENTIFIER 	| Programatically determined            	|
 | PCF_MAT_DESCR         	| DESCRIPTION                 	| Mandatory description of the support. 	|
 
-See [Pipe supports] (https://github.com/shtirlitsDva/Revit-PCF-Exporter/wiki/Pipe-supports) for how to implement supports in Revit so that application parses them correctly.
+See [Pipe supports](https://github.com/shtirlitsDva/Revit-PCF-Exporter/wiki/Pipe-supports) for how to implement supports in Revit so that application parses them correctly.
 
-#System Isometrics
+# System Isometrics
 Not implemented
 
-#End Connection and Position Types
+# End Connection and Position Types
 Not implemented
 
-#Equipment Isometrics
+# Equipment Isometrics
 Not implemented
 
-#Special Types of Joint
+# Special Types of Joint
 The special types of joint may be achieved through manipulating the SKEY and end data. Experiment by setting up a few different types with different settings as described in the corresponding chapter in PCF Reference Guide.
 
 Use PCF_ELEM_END1 and PCF_ELEM_END2 to specify needed end data.
