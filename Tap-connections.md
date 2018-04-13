@@ -1,7 +1,6 @@
 PCF Export provides a tool to define tap connections in the PCF export. In PCF Reference Guide a Tap connection is defined as: "tap connection is usually a connection between between a component and a small bore pipe". Thus you can connect a pipe to an element other than pipe through a tap connection.
 
-#Procedure
-1. Install PCF Tools add-in.
+# Procedure
 1. Start Revit and open a process piping project. Start working with PCF data export as detailed in the documentation. When a tap connection is needed proceed to next step.
 1. **(1)** Select "Add-Ins" tab. **(2)** Click "Tap Connection" button in PCF Tools panel.
     ![](https://github.com/shtirlitsDva/Revit-PCF-Exporter/wiki/pics/QS_000011.png)
