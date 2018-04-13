@@ -8,5 +8,5 @@ The file exported from a yet to be configured model looks like following:
     ![](https://github.com/shtirlitsDva/Revit-PCF-Exporter/wiki/pics/QS_000009.png)
 
 ## Populating the spreadsheet
-The EXCEL file then needs to be populated with PCF compliant values. Each column (except the first) with a parameter name in the first row needs to be filled out with appropriate data. For explanation about parameter names and PCF valid input see [PCF Compliance] (https://github.com/shtirlitsDva/pcf-exporter/wiki/PCF-compliance). The final product looks like the following (not all columns are shown):
+The EXCEL file then needs to be populated with PCF compliant values. Each column (except the first) with a parameter name in the first row needs to be filled out with appropriate data. For explanation about parameter names and PCF valid input see [PCF Compliance](https://github.com/shtirlitsDva/pcf-exporter/wiki/PCF-compliance). The final product looks like the following (not all columns are shown):
     ![](https://github.com/shtirlitsDva/Revit-PCF-Exporter/wiki/pics/QS_000010.png)
