@@ -2,7 +2,7 @@ PCF Export is an add-in for Autodesk Revit software. The primary objective of th
 
 The add-in operates on pipes, pipe fittings (elbows, tees etc.) and pipe accessories (valves, instruments etc.). A number of shared parameters is created for the elements in these categories and piping systems. The user creates a Microsoft EXCEL file which contains all the data that needs to be pushed to the parameters. The data must be PCF compliant (Please see [this](http://www.intergraph.com/assets/pressreleases/2015/05-12-2015.aspx) web page for the specification of the PCF file format). When the setup file is ready, the user populates the parameters of the Revit elements. After configuring the output it is ready to be exported. Finally, the program reads the geometric data from elements and their connectors, the PCF identity data from the populated parameters and then writes to a valid PCF file.
 
-#Parameters
+# Parameters
 The program creates a number of parameters which are used to store PCF compliant data which in turn is used to compose a valid PCF file.
 
 All caps are used in the naming of parameters. The names start with keyword "PCF" to make them easier to discern from other parameters. Second part of name indicates the area of application: "ELEM" is for element data, "PIPL" is for pipeline data, "MAT" is for material data. The last part is a similar sounding albeit made shorter reference to a PCF keyword. See [PCF Complinace](https://github.com/shtirlitsDva/pcf-exporter/wiki/PCF-compliance) for details.
